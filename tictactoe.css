@@ -1,4 +1,7 @@
 /* Add CSS rules here! */
+body{
+    background-color: black;
+}
 .container{
   display: flex;
   width: 300px;
