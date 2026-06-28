@@ -1,12 +1,14 @@
 /* Add CSS rules here! */
 body{
     background-color: black;
+    overflow: hidden;
 }
 .container{
   display: flex;
   width: 300px;
  padding: 30%;
   flex-wrap: wrap;
+  background-color: black;
 }
 .box{
   width: 80px;
@@ -19,6 +21,7 @@ body{
   text-align: center;
   border: 5px solid white;
   font-family: "Roboto", sans-serif;
+  box-shadow: 0px 0px 15px 5px rgba(255, 191, 0, 0.957);
 }
 .X{
   background-color: lightblue;
